@@ -17,7 +17,9 @@ export interface StudyContent { description: string; scripture: string[]; questi
 export interface CanonBook { slug: string; name: string; abbr: string }
 export interface Redirect { from: string; to: string; match: string; note?: string }
 export interface Contact { streetAddress: string; addressLocality: string; addressRegion: string; postalCode: string; phone: string; email: string; map: string }
-export interface Settings { notice: { show: boolean; text: string }; contact: Contact; services: string[] }
+/** The band at the top of the home page. An empty date means no date; with a date it comes down the day after. */
+export interface Announcement { show: boolean; label: string; title: string; date: string; linkText: string; linkHref: string }
+export interface Settings { notice: { show: boolean; text: string }; announcement?: Announcement; contact: Contact; services: string[] }
 export type Source = "sermonaudio" | "captions" | "church";
 
 export interface SiteData {

@@ -54,6 +54,9 @@ Contents read/write, Actions read); there is no server, password store or databa
   launch: the live server pulls from that release within 2 minutes (see `deploy/production/README.md`).
 - **`.github/workflows/admin.yml`** publishes the admin to GitHub Pages (Settings → Pages → Source: GitHub Actions).
 - Sermons added in the admin get IDs from 1,000,001 up; web addresses of published items are locked.
+- **Home page announcement:** the coloured band above the welcome heading (`announcement` in `site-settings.json`,
+  edited on the admin's home screen next to the church notice): a title, an optional date and an optional button.
+  With a date it comes down by itself at the first rebuild after that day (`currentAnnouncement` in `src/lib/site.ts`).
 - **Pages** shows each page and article as it looks on the site (`admin/src/app/preview.ts` draws it inside
   `admin/src/pages/preview-frame.astro`, which carries the site's own stylesheets) and lets editors click any
   text and type, with a toolbar for bold, italic and links; "Edit as a form" is still there for anything else.

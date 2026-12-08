@@ -84,7 +84,7 @@ function duplicates(values) {
  * @param {{series: object[], sessions: object[]}} [d.studies]
  * @param {string[]} [d.studyContentFiles] slugs that have a content file (CLI only)
  * @param {Record<string, object>} [d.studyContent] parsed content files to check (any subset)
- * @param {{notice: {show: boolean, text: string}}} [d.settings]
+ * @param {{notice: {show: boolean, text: string}, announcement?: {show: boolean, title: string, label?: string, date?: string, linkText?: string, linkHref?: string}}} [d.settings]
  * @param {Record<string, object>} [d.images]
  * @param {object[]} [d.pages]
  * @param {object[]} [d.redirects]
@@ -225,6 +225,27 @@ export function validateData(d) {
     const n = d.settings.notice;
     if (!n || typeof n.show !== "boolean" || typeof n.text !== "string") fail("Site settings: the notice needs show (true/false) and text");
     else if (n.show && !n.text.trim()) fail("Site settings: the notice is switched on but has no text");
+    const a = d.settings.announcement;
+    if (a !== undefined) {
+      if (!a || typeof a.show !== "boolean" || typeof a.title !== "string") fail("Site settings: the announcement needs show (true/false) and a title");
+      else if (["label", "date", "linkText", "linkHref"].some((k) => a[k] !== undefined && typeof a[k] !== "string")) fail("Site settings: the announcement's label, date, button label and button link must be text");
+      else {
+        const linkText = (a.linkText ?? "").trim();
+        const linkHref = (a.linkHref ?? "").trim();
+        if (a.show && !a.title.trim()) fail("Site settings: the announcement is switched on but has no title");
+        if (a.title.length > 140) fail("Site settings: the announcement title is too long (140 characters at most)");
+        if ((a.label ?? "").length > 30) fail("Site settings: the announcement label is too long (30 characters at most)");
+        if (linkText.length > 30) fail("Site settings: the announcement button label is too long (30 characters at most)");
+        if (a.date && !isDate(a.date)) fail("Site settings: the announcement date should be like 2027-01-03");
+        // The same shape src/lib/site.ts accepts: an https address, or a page on this site (not //host or /\host).
+        if (linkText && !/^(?:https:\/\/\S+|\/(?![/\\])[^\s\\]*)$/u.test(linkHref)) fail("Site settings: the announcement button needs a link that starts with https:// or /");
+        else if (linkHref && !linkText) fail("Site settings: the announcement link needs a button label");
+        else {
+          const known = knownPaths(d);
+          if (known && linkHref.startsWith("/") && !isKnownPath(linkHref, known)) fail(`Site settings: the announcement button links to "${linkHref}", a page that does not exist`);
+        }
+      }
+    }
     const c = d.settings.contact;
     if (c) {
       if (!c.streetAddress?.trim() || !c.addressLocality?.trim()) fail("Church details: the street address and suburb are needed");

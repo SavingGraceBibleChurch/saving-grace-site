@@ -1,5 +1,63 @@
 /* Homepage. */
 
+/* ------------------------------------------------------------ announcement */
+/* The band above the hero (site-settings.json "announcement", edited in the admin). */
+.announce { position: relative; overflow: clip; background: var(--ember); color: #fff; }
+.announce::before {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(48rem 20rem at 88% -30%, rgb(255 255 255 / 0.18), rgb(255 255 255 / 0) 70%);
+}
+.announce__inner {
+  position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center;
+  gap: 1.25rem clamp(1.25rem, 0.5rem + 3vw, 3rem); padding-block: clamp(1.5rem, 1.1rem + 1.8vw, 2.5rem);
+}
+.announce__date {
+  display: grid; justify-items: center; gap: 0.3rem; min-width: 7rem; margin: 0; padding: 1.35rem 1rem 0.95rem;
+  border-radius: 999px 999px var(--radius) var(--radius); background: var(--paper); color: var(--navy);
+  text-align: center; box-shadow: var(--shadow-md);
+}
+.announce__weekday, .announce__month { font: 600 0.6875rem / 1 var(--font-sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ember-deep); }
+.announce__day { font-family: var(--font-serif); font-size: 3.25rem; font-weight: 450; line-height: 0.9; letter-spacing: -0.03em; }
+.announce__label {
+  display: inline-flex; align-items: center; gap: 0.75rem; margin: 0;
+  font: 600 var(--step--1) / 1.2 var(--font-sans); letter-spacing: 0.14em; text-transform: uppercase;
+}
+.announce__label::before { content: ""; flex: none; width: 2rem; height: 1px; background: currentColor; }
+.announce__title { max-width: 26ch; margin: 0.6rem 0 0; font-family: var(--font-serif); font-size: var(--step-3); font-weight: 450; line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; }
+.announce__when { margin: 0.65rem 0 0; font-family: var(--font-serif); font-size: var(--step-1); line-height: 1.3; }
+.announce__cta { justify-self: end; white-space: nowrap; }
+/* With no date there is no tile, so the text takes the tile's column as well. */
+.announce__inner > .announce__body:first-child { grid-column: 1 / span 2; }
+.announce :focus-visible { outline-color: #fff; }
+@media (prefers-reduced-motion: no-preference) {
+  .announce__inner > * { animation: rise 0.9s var(--ease) both; }
+  .announce__inner > :nth-child(2) { animation-delay: 0.08s; }
+  .announce__inner > :nth-child(3) { animation-delay: 0.16s; }
+}
+@media (max-width: 48rem) {
+  .announce__inner { grid-template-columns: auto minmax(0, 1fr); }
+  .announce__inner > .announce__body:first-child { grid-column: 1 / -1; }
+  .announce__cta { grid-column: 1 / -1; justify-self: start; }
+}
+@media (max-width: 30rem) {
+  .announce__inner { align-items: start; }
+  .announce__date { min-width: 5.25rem; padding: 1.1rem 0.6rem 0.75rem; }
+  .announce__day { font-size: 2.5rem; }
+  .announce__label::before { display: none; }
+  .announce__cta { justify-self: stretch; }
+}
+/* Small phones, and large text zoom: the tile sits above the text so neither is squeezed. */
+@media (max-width: 22.5rem) {
+  .announce__inner { grid-template-columns: minmax(0, 1fr); }
+  .announce__date { justify-self: start; }
+}
+@media print {
+  .announce { background: none; color: var(--ink); }
+  .announce::before { display: none; }
+  .announce__date { border: 1px solid var(--line-strong); box-shadow: none; }
+  .announce__cta { display: none; }
+}
+
 /* ------------------------------------------------------------------- hero */
 .hero { position: relative; overflow: clip; padding-block: clamp(2.5rem, 1.5rem + 4vw, 5.5rem) clamp(3.5rem, 2rem + 6vw, 7.5rem); }
 .hero::before {

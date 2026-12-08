@@ -1,7 +1,15 @@
 {
  "notice": {
-  "show": false,
-  "text": "Church Notice: There are no Tuesday Night Studies due to church renovations."
+  "show": true,
+  "text": "Church Notice: Tuesday Night Studies are paused."
+ },
+ "announcement": {
+  "show": true,
+  "label": "Announcement",
+  "title": "Our first worship service at 100 Sydney Road, Coburg",
+  "date": "2027-01-03",
+  "linkText": "Get directions",
+  "linkHref": "https://www.google.com/maps/search/?api=1&query=100+Sydney+Road%2C+Coburg+VIC+3058"
  },
  "contact": {
   "streetAddress": "Unit 5/217-219 Mickleham Rd",

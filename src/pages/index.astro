@@ -5,14 +5,19 @@ import SermonFeature from "../components/SermonFeature.astro";
 import EventRow from "../components/EventRow.astro";
 import Picture from "../components/Picture.astro";
 import { home, sermons, SITE, SITE_NAME } from "../lib/content";
-import { upcoming, melbourneToday } from "../lib/events";
-import { contact } from "../lib/site";
+import { upcoming, melbourneToday, formatLongDate } from "../lib/events";
+import { contact, currentAnnouncement } from "../lib/site";
 
 const { seo, copy } = home;
 const hero = copy.heroCopy;
 const services = copy.servicesCopy;
 const about = copy.aboutCopy;
-const soon = upcoming(melbourneToday(), 21, 4);
+const today = melbourneToday();
+const soon = upcoming(today, 21, 4);
+const announcement = currentAnnouncement(today);
+// "Sunday 3 January 2027" -> the pieces of the date tile.
+const announcementDate = announcement?.date ? formatLongDate(announcement.date).split(" ") : null;
+const announcementExternal = Boolean(announcement?.linkHref.startsWith("https://"));
 const [latest, ...recent] = sermons.slice(0, 3);
 // "Sunday Morning 10:30am (Formal)" -> big numerals "10:30" and "am".
 const clock = (title: string) => title.match(/(\d{1,2}:\d{2})\s*(am|pm)/iu);
@@ -71,6 +76,29 @@ const jsonLd = [
   ogImage="/media/congregation.jpg"
   jsonLd={jsonLd}
 >
+  {announcement && (
+    <section class="announce" aria-labelledby="announce-title" data-pagefind-ignore>
+      <div class="wrap announce__inner">
+        {announcementDate && (
+          <p class="announce__date" aria-hidden="true">
+            <span class="announce__weekday">{announcementDate[0]}</span>
+            <span class="announce__day">{announcementDate[1]}</span>
+            <span class="announce__month">{announcementDate[2]} {announcementDate[3]}</span>
+          </p>
+        )}
+        <div class="announce__body">
+          <p class="announce__label">{announcement.label}</p>
+          <p class="announce__title" id="announce-title">{announcement.title}</p>
+          {announcement.date && <p class="announce__when"><time datetime={announcement.date}>{formatLongDate(announcement.date)}</time></p>}
+        </div>
+        {announcement.linkText && (
+          <a class="button button--onink announce__cta" href={announcement.linkHref} {...(announcementExternal ? { target: "_blank", rel: "noopener" } : {})}>
+            {announcement.linkText}{announcementExternal && <span class="sr-only"> (opens in a new tab)</span>}
+          </a>
+        )}
+      </div>
+    </section>
+  )}
   <section class="hero" aria-labelledby="hero-heading">
     <div class="wrap hero__grid">
       <div class="hero__text">

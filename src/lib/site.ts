@@ -7,6 +7,25 @@ export interface NavItem { label: string; href: string; menu?: NavLink[] }
 /** The banner above the header, edited in the admin. Empty when switched off. */
 export const notice = settings.notice.show ? settings.notice.text.trim() : "";
 
+export interface Announcement { label: string; title: string; date: string | null; linkText: string; linkHref: string }
+/**
+ * The announcement band at the top of the home page, edited in the admin. Null when it is switched off, has no
+ * title, or its date has passed (the site rebuilds every day, so it comes down by itself the day after).
+ */
+export function currentAnnouncement(today: string): Announcement | null {
+  const a = (settings as { announcement?: Record<string, unknown> }).announcement;
+  const text = (key: string) => (typeof a?.[key] === "string" ? (a[key] as string).trim() : "");
+  const title = text("title");
+  if (a?.show !== true || !title) return null;
+  const date = /^\d{4}-\d{2}-\d{2}$/u.test(text("date")) ? text("date") : null;
+  if (date && today > date) return null;
+  const linkText = text("linkText");
+  const linkHref = text("linkHref");
+  // The same shape scripts/lib/validate.mjs accepts: an https address, or a page on this site.
+  const linked = Boolean(linkText) && /^(?:https:\/\/\S+|\/(?![/\\])[^\s\\]*)$/u.test(linkHref);
+  return { label: text("label") || "Announcement", title, date, linkText: linked ? linkText : "", linkHref: linked ? linkHref : "" };
+}
+
 // Address, phone, email and service times are edited in the admin (Church details).
 const details = settings.contact;
 export const contact = {
