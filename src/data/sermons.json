@@ -1,5 +1,77 @@
 [
  {
+  "wpId": 1000003,
+  "slug": "living-life-in-the-will-of-god",
+  "path": "/sermons/living-life-in-the-will-of-god/",
+  "title": "Living Life in the Will of God",
+  "date": "2026-12-06",
+  "modified": "2026-12-08",
+  "speakers": [
+   "ralph-gambardella"
+  ],
+  "series": [
+   "1-peter"
+  ],
+  "books": [
+   "1-peter"
+  ],
+  "passages": [
+   "1-peter-41-6"
+  ],
+  "passage": "1 Peter 4:1-6",
+  "youtubeId": "-_ZdNzhHl_g",
+  "sermonAudioId": null,
+  "pdf": null,
+  "body": null,
+  "seo": {
+   "title": "Living Life in the Will of God - Saving Grace Bible Church - Bible-Based Worship in Melbourne",
+   "description": "",
+   "canonical": "/sermons/living-life-in-the-will-of-god/",
+   "indexable": true,
+   "h1": null,
+   "ogType": "website",
+   "ogTitle": null,
+   "ogDescription": null,
+   "captured": false
+  }
+ },
+ {
+  "wpId": 1000002,
+  "slug": "from-zealot-to-godliness",
+  "path": "/sermons/from-zealot-to-godliness/",
+  "title": "From Zealot to Godliness",
+  "date": "2026-11-29",
+  "modified": "2026-12-08",
+  "speakers": [
+   "wesam-saad"
+  ],
+  "series": [
+   "luke"
+  ],
+  "books": [
+   "luke"
+  ],
+  "passages": [
+   "luke-615"
+  ],
+  "passage": "Luke 6:15",
+  "youtubeId": "3z9AroIe6sc",
+  "sermonAudioId": null,
+  "pdf": null,
+  "body": null,
+  "seo": {
+   "title": "From Zealot to Godliness - Saving Grace Bible Church - Bible-Based Worship in Melbourne",
+   "description": "",
+   "canonical": "/sermons/from-zealot-to-godliness/",
+   "indexable": true,
+   "h1": null,
+   "ogType": "website",
+   "ogTitle": null,
+   "ogDescription": null,
+   "captured": false
+  }
+ },
+ {
   "wpId": 1000001,
   "slug": "james-from-thunder-to-grace",
   "path": "/sermons/james-from-thunder-to-grace/",
