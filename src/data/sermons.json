@@ -1,5 +1,41 @@
 [
  {
+  "wpId": 1000004,
+  "slug": "the-blessings-of-forgiveness",
+  "path": "/sermons/the-blessings-of-forgiveness/",
+  "title": "The Blessings of Forgiveness",
+  "date": "2026-12-13",
+  "modified": "2026-12-17",
+  "speakers": [
+   "rodney-hole"
+  ],
+  "series": [
+   "topical"
+  ],
+  "books": [
+   "psalms"
+  ],
+  "passages": [
+   "psalms-32"
+  ],
+  "passage": "Psalm 32",
+  "youtubeId": "YLoYMRFnWmQ",
+  "sermonAudioId": null,
+  "pdf": null,
+  "body": null,
+  "seo": {
+   "title": "The Blessings of Forgiveness - Saving Grace Bible Church - Bible-Based Worship in Melbourne",
+   "description": "",
+   "canonical": "/sermons/the-blessings-of-forgiveness/",
+   "indexable": true,
+   "h1": null,
+   "ogType": "website",
+   "ogTitle": null,
+   "ogDescription": null,
+   "captured": false
+  }
+ },
+ {
   "wpId": 1000003,
   "slug": "living-life-in-the-will-of-god",
   "path": "/sermons/living-life-in-the-will-of-god/",

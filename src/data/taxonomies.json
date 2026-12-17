@@ -7529,5 +7529,22 @@
    "indexable": true,
    "captured": false
   }
+ },
+ {
+  "kind": "passage",
+  "slug": "psalms-32",
+  "name": "Psalms 32",
+  "count": 0,
+  "path": "/sermons/passage/psalms-32/",
+  "legacyQuery": [
+   "sermon_topics",
+   "psalms-32"
+  ],
+  "seo": {
+   "title": "Psalms 32 - Saving Grace Bible Church - Bible-Based Worship in Melbourne",
+   "description": "",
+   "indexable": true,
+   "captured": false
+  }
  }
 ]
