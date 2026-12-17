@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHead from "../../components/PageHead.astro";
-import { events, venues, occurrencesBetween, scheduleLabel, isRecurring, formatLongDate, formatTimeRange, melbourneToday, melbourneOffset, addDays } from "../../lib/events";
+import { events, venues, occurrencesBetween, scheduleLabel, isRecurring, isPaused, formatLongDate, formatTimeRange, melbourneToday, melbourneOffset, addDays } from "../../lib/events";
 import { excerpt } from "../../lib/extras";
 import { pageById, imageFor, SITE, SITE_NAME } from "../../lib/content";
 import { inline, plainText } from "../../lib/markup";
@@ -17,7 +17,11 @@ const venue = venues[event.venue];
 const ministry = event.page ? pageById(event.page) : undefined;
 const image = imageFor(event.media);
 // What, when and where first (so each event reads differently in search results), then its own words.
-const description = excerpt(`${event.title}: ${scheduleLabel(event)}${venue ? ` at ${venue.name}` : ""}. ${plainText(event.description[0] ?? "")}`, 158);
+const paused = isPaused(event, today);
+// A paused event's own text still invites people to come, so its search description says only that it is paused.
+const description = paused
+  ? `${event.title}${venue ? ` at ${venue.name}` : ""} is paused for now, so no dates are scheduled.`
+  : excerpt(`${event.title}: ${scheduleLabel(event)}${venue ? ` at ${venue.name}` : ""}. ${plainText(event.description[0] ?? "")}`, 158);
 const firstDate = next[0]?.date ?? (event.schedule.kind === "single" ? event.schedule.date : null);
 const jsonLd = firstDate && venue ? [{
   "@context": "https://schema.org",
@@ -44,14 +48,14 @@ const jsonLd = firstDate && venue ? [{
   jsonLd={jsonLd}
 >
   <article class="page page--event">
-    <PageHead title={event.title} trail={[{ label: "Home", href: "/" }, { label: "News & Events", href: "/events/" }]} eyebrow={isRecurring(event) ? "Regular gathering" : "Event"} lede={scheduleLabel(event)} hero={event.media ? { media: event.media, treatment: "aside" } : null} />
+    <PageHead title={event.title} trail={[{ label: "Home", href: "/" }, { label: "News & Events", href: "/events/" }]} eyebrow={isRecurring(event) ? "Regular gathering" : "Event"} lede={paused ? "Paused for now" : scheduleLabel(event)} hero={event.media ? { media: event.media, treatment: "aside" } : null} />
     <div class="page__body">
       <div class="event-detail">
         <section class="event-detail__dates" aria-labelledby="dates-heading">
           <h2 id="dates-heading" class="page__h2">{next.length > 1 ? "Next dates" : "When"}</h2>
           {next.length
             ? <ul class="page__list" role="list">{next.map((o) => <li><time datetime={`${o.date}T${o.start}`}>{formatLongDate(o.date)}</time>, {formatTimeRange(o.start, o.end)}</li>)}</ul>
-            : <p>{event.schedule.kind === "single" ? `This event took place on ${formatLongDate(event.schedule.date)}, ${formatTimeRange(event.start, event.end)}.` : "No upcoming date is scheduled."}</p>}
+            : <p>{event.schedule.kind === "single" ? `This event took place on ${formatLongDate(event.schedule.date)}, ${formatTimeRange(event.start, event.end)}.` : paused ? "This gathering is paused for now, so no dates are scheduled." : "No upcoming date is scheduled."}</p>}
         </section>
         {venue && (
           <section class="event-detail__venue" aria-labelledby="venue-heading">

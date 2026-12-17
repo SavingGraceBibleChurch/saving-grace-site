@@ -17,6 +17,8 @@ export function describeSchedule(s: Schedule) {
   const every = s.kind === "weekly" ? `Every ${WEEKDAYS[s.weekday]}` : `First ${WEEKDAYS[s.weekday]} of the month`;
   return `${every}, from ${shortDate(s.from)}${s.until ? ` to ${shortDate(s.until)}` : ""}`;
 }
+/** A repeating event that is switched off for now: it has no dates on the website until it is switched back on. */
+const isPaused = (e: ChurchEvent) => e.schedule.kind !== "single" && e.schedule.paused === true;
 const isPast = (e: ChurchEvent) => (e.schedule.kind === "single" ? e.schedule.date < today() : Boolean(e.schedule.until && e.schedule.until < today()));
 
 export function eventListPage(ctx: Ctx): Node {
@@ -29,7 +31,7 @@ export function eventListPage(ctx: Ctx): Node {
       h("a", { class: "rows__link", attrs: { href: `#/events/${encodeURIComponent(e.id)}` } },
         h("span", { class: "rows__date", text: `${to12h(e.start)}` }),
         h("span", { class: "rows__main" }, h("span", { class: "rows__title", text: e.title }), h("span", { class: "rows__meta", text: `${describeSchedule(e.schedule)} · ${venues[e.venue]?.name ?? e.venue}` })),
-        h("span", { class: "rows__badges" }, isPast(e) ? badge("Finished", "muted") : e.schedule.kind === "single" ? badge("One-off", "info") : badge("Regular", "ok")))))));
+        h("span", { class: "rows__badges" }, isPast(e) ? badge("Finished", "muted") : isPaused(e) ? badge("Paused", "warn") : e.schedule.kind === "single" ? badge("One-off", "info") : badge("Regular", "ok")))))));
 }
 
 export async function eventEditPage(ctx: Ctx, id: string | null): Promise<Node> {
@@ -61,7 +63,7 @@ export async function eventEditPage(ctx: Ctx, id: string | null): Promise<Node> 
   const kindSelect = select([{ value: "weekly", label: "Every week" }, { value: "monthly-first", label: "First week of every month" }, { value: "single", label: "One day only" }], draft.schedule.kind, (v) => {
     const prev = draft.schedule;
     const day = prev.kind === "single" ? prev.date : prev.from;
-    draft.schedule = v === "single" ? { kind: "single", date: day } : { kind: v as "weekly" | "monthly-first", weekday: prev.kind === "single" ? new Date(`${day}T00:00:00`).getDay() : prev.weekday, from: day, ...(prev.kind !== "single" && prev.until ? { until: prev.until } : {}), ...(prev.kind !== "single" && prev.exclusions?.length ? { exclusions: prev.exclusions } : {}) };
+    draft.schedule = v === "single" ? { kind: "single", date: day } : { kind: v as "weekly" | "monthly-first", weekday: prev.kind === "single" ? new Date(`${day}T00:00:00`).getDay() : prev.weekday, from: day, ...(prev.kind !== "single" && prev.until ? { until: prev.until } : {}), ...(prev.kind !== "single" && prev.exclusions?.length ? { exclusions: prev.exclusions } : {}), ...(prev.kind !== "single" && prev.paused === true ? { paused: true } : {}) };
     renderSchedule();
   });
   const renderSchedule = () => {
@@ -84,11 +86,16 @@ export async function eventEditPage(ctx: Ctx, id: string | null): Promise<Node> 
       renderSkipped();
     });
     renderSkipped();
+    const pausedId = nextId("paused");
+    const pausedBox = h("input", { attrs: { type: "checkbox", id: pausedId, "aria-describedby": `${pausedId}-hint` }, checked: s.paused === true, on: { change: () => { if (pausedBox.checked) s.paused = true; else delete s.paused; setDirty(true); } } });
     mount(scheduleHost,
       field("Day", select(WEEKDAYS.map((d, i) => ({ value: String(i), label: d })), String(s.weekday), (v) => { s.weekday = Number(v); })),
       field("Starting from", input(s.from, { type: "date" }, (v) => { s.from = v; })),
       field("Until (optional)", input(s.until ?? "", { type: "date" }, (v) => { if (v) s.until = v; else delete s.until; }), { hint: "Leave empty if it carries on." }),
-      h("div", { class: "field field--wide" }, h("span", { class: "field__label", text: "Skipped dates" }), skipped, h("div", { class: "row" }, skipInput, addSkip), h("p", { class: "field__hint", text: "For holidays and other weeks it doesn't meet." })));
+      h("div", { class: "field field--wide" }, h("span", { class: "field__label", text: "Skipped dates" }), skipped, h("div", { class: "row" }, skipInput, addSkip), h("p", { class: "field__hint", text: "For holidays and other weeks it doesn't meet." })),
+      h("div", { class: "field field--wide" },
+        h("label", { class: "switch", attrs: { for: pausedId } }, pausedBox, h("span", { class: "switch__track", attrs: { "aria-hidden": "true" } }), h("span", { text: "Paused for now" })),
+        h("p", { class: "field__hint", attrs: { id: `${pausedId}-hint` }, text: "Takes its dates off the calendar, the home page and the calendar feed until you switch this off. Its own page stays, and says it is paused." })));
   };
   renderSchedule();
 
@@ -155,7 +162,7 @@ export async function eventEditPage(ctx: Ctx, id: string | null): Promise<Node> 
 function orderEvent(e: ChurchEvent): ChurchEvent {
   const s = e.schedule;
   const schedule: Schedule = s.kind === "single" ? { kind: "single", date: s.date }
-    : { kind: s.kind, weekday: s.weekday, from: s.from, ...(s.until ? { until: s.until } : {}), ...(s.exclusions?.length ? { exclusions: s.exclusions } : {}) };
+    : { kind: s.kind, weekday: s.weekday, from: s.from, ...(s.until ? { until: s.until } : {}), ...(s.exclusions?.length ? { exclusions: s.exclusions } : {}), ...(s.paused === true ? { paused: true } : {}) };
   const out: Record<string, unknown> = { id: e.id, title: e.title, path: e.path, schedule, start: e.start, end: e.end, venue: e.venue, description: e.description };
   for (const key of ["page", "media", "legacyPaths", "sourceIds", "tag"] as const) if ((e as unknown as Record<string, unknown>)[key] !== undefined) out[key] = (e as unknown as Record<string, unknown>)[key];
   return out as unknown as ChurchEvent;

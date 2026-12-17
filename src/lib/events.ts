@@ -25,6 +25,7 @@ export function occurrencesBetween(event: ChurchEvent, from: string, until: stri
     if (schedule.date >= from && schedule.date <= until) push(schedule.date);
     return results;
   }
+  if (schedule.paused === true) return results;
   const exclusions = new Set(schedule.exclusions ?? []);
   const stop = schedule.until && schedule.until < until ? schedule.until : until;
   if (schedule.kind === "weekly") {
@@ -66,6 +67,10 @@ export function nextOccurrence(id: string, today: string): Occurrence | null {
 }
 
 export const isRecurring = (event: ChurchEvent) => event.schedule.kind !== "single";
+/** A repeating event that is not meeting for now (switched in the admin). It has no dates until it resumes.
+ *  One whose end date has passed counts as finished, not paused. */
+export const isPaused = (event: ChurchEvent, today: string) =>
+  event.schedule.kind !== "single" && event.schedule.paused === true && !(event.schedule.until && event.schedule.until < today);
 
 export function pastEvents(today: string): ChurchEvent[] {
   const key = (e: ChurchEvent) => (e.schedule.kind === "single" ? e.schedule.date : e.schedule.until ?? e.schedule.from);

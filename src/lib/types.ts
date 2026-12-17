@@ -106,9 +106,10 @@ export interface TaxonomyTerm {
   seo: Seo;
 }
 
+/** `paused` takes a repeating event's dates off the calendar until it is switched back on; its page stays. */
 export type Schedule =
-  | { kind: "weekly"; weekday: number; from: string; until?: string; exclusions?: string[] }
-  | { kind: "monthly-first"; weekday: number; from: string; until?: string; exclusions?: string[] }
+  | { kind: "weekly"; weekday: number; from: string; until?: string; exclusions?: string[]; paused?: boolean }
+  | { kind: "monthly-first"; weekday: number; from: string; until?: string; exclusions?: string[]; paused?: boolean }
   | { kind: "single"; date: string };
 
 export interface ChurchEvent {

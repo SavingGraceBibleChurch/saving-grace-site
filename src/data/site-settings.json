@@ -5,8 +5,8 @@
  },
  "announcement": {
   "show": true,
-  "label": "Announcement",
-  "title": "Our first worship service at 100 Sydney Road, Coburg",
+  "label": "We’re moving",
+  "title": "Our first worship service in our new home at 100 Sydney Road, Coburg",
   "date": "2027-01-03",
   "linkText": "Get directions",
   "linkHref": "https://www.google.com/maps/search/?api=1&query=100+Sydney+Road%2C+Coburg+VIC+3058"

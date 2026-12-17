@@ -171,12 +171,14 @@ export function validateData(d) {
       const s = e.schedule ?? {};
       if (s.kind === "single") {
         if (!isDate(s.date)) fail(`${label}: date "${s.date}" is not a real date`);
+        if (s.paused !== undefined) fail(`${label}: only a repeating event can be paused`);
       } else if (s.kind === "weekly" || s.kind === "monthly-first") {
         if (!Number.isInteger(s.weekday) || s.weekday < 0 || s.weekday > 6) fail(`${label}: weekday must be 0 (Sunday) to 6 (Saturday)`);
         if (!isDate(s.from)) fail(`${label}: start date "${s.from}" is not a real date`);
         if (s.until !== undefined && !isDate(s.until)) fail(`${label}: end date "${s.until}" is not a real date`);
         if (s.until && isDate(s.from) && s.until < s.from) fail(`${label}: ends before it starts`);
         for (const x of s.exclusions ?? []) if (!isDate(x)) fail(`${label}: skipped date "${x}" is not a real date`);
+        if (s.paused !== undefined && typeof s.paused !== "boolean") fail(`${label}: paused must be true or false`);
       } else fail(`${label}: schedule must be weekly, monthly-first or single`);
     }
   }

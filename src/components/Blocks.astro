@@ -1,7 +1,7 @@
 ---
 import type { Block } from "../lib/types";
 import { inline, isExternal } from "../lib/markup";
-import { eventById, nextOccurrence, formatLongDate, formatTimeRange, melbourneToday } from "../lib/events";
+import { eventById, nextOccurrence, isPaused, formatLongDate, formatTimeRange, melbourneToday } from "../lib/events";
 import Picture from "./Picture.astro";
 import JournalList from "./JournalList.astro";
 import EventsCalendar from "./EventsCalendar.astro";
@@ -78,6 +78,8 @@ const ext = (href: string) => (isExternal(href) ? { rel: "noopener" } : {});
       const event = eventById(block.event);
       if (!event) return null;
       const next = nextOccurrence(block.event, today);
+      // A paused event has no next date, so "Join us for our next study on:" would not make sense.
+      if (isPaused(event, today)) return <p class="next-event"><span class="next-event__label">Paused for now</span>{" "}<a class="next-event__link" href={event.path}>{event.title}</a></p>;
       return (
         <p class="next-event"><span class="next-event__label">{block.label}</span>{" "}
           {next
