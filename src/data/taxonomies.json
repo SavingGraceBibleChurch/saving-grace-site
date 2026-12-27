@@ -7546,5 +7546,22 @@
    "indexable": true,
    "captured": false
   }
+ },
+ {
+  "kind": "passage",
+  "slug": "psalms-90",
+  "name": "Psalms 90",
+  "count": 0,
+  "path": "/sermons/passage/psalms-90/",
+  "legacyQuery": [
+   "sermon_topics",
+   "psalms-90"
+  ],
+  "seo": {
+   "title": "Psalms 90 - Saving Grace Bible Church - Bible-Based Worship in Melbourne",
+   "description": "",
+   "indexable": true,
+   "captured": false
+  }
  }
 ]

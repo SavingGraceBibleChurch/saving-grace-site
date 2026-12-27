@@ -1,5 +1,41 @@
 [
  {
+  "wpId": 1000005,
+  "slug": "hope-in-god",
+  "path": "/sermons/hope-in-god/",
+  "title": "Hope in God",
+  "date": "2026-12-20",
+  "modified": "2026-12-27",
+  "speakers": [
+   "yang-yu"
+  ],
+  "series": [
+   "topical"
+  ],
+  "books": [
+   "psalms"
+  ],
+  "passages": [
+   "psalms-90"
+  ],
+  "passage": "Psalm 90",
+  "youtubeId": "je0HTfRwnvI",
+  "sermonAudioId": null,
+  "pdf": null,
+  "body": null,
+  "seo": {
+   "title": "Hope in God - Saving Grace Bible Church - Bible-Based Worship in Melbourne",
+   "description": "",
+   "canonical": "/sermons/hope-in-god/",
+   "indexable": true,
+   "h1": null,
+   "ogType": "website",
+   "ogTitle": null,
+   "ogDescription": null,
+   "captured": false
+  }
+ },
+ {
   "wpId": 1000004,
   "slug": "the-blessings-of-forgiveness",
   "path": "/sermons/the-blessings-of-forgiveness/",
