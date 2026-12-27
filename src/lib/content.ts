@@ -5,6 +5,7 @@ import taxonomiesData from "../data/taxonomies.json";
 import imagesData from "../data/images.json";
 import homeData from "../data/home.json";
 import type { Image, Page, Post, Sermon, TaxonomyKind, TaxonomyTerm } from "./types";
+import { contact } from "./site";
 
 export const pages = pagesData as unknown as Page[];
 export const posts = postsData as unknown as Post[];
@@ -55,7 +56,7 @@ export function youtubeThumbnail(id: string): string {
 export function sermonSummary(sermon: Sermon): string {
   const parts = [`${sermon.title}, a sermon by ${speakerName(sermon)}`];
   if (sermon.passage) parts.push(`on ${sermon.passage}`);
-  return `${parts.join(" ")} at Saving Grace Bible Church, Westmeadows, Melbourne.`;
+  return `${parts.join(" ")} at Saving Grace Bible Church, ${contact.addressLocality}, Melbourne.`;
 }
 
 export function chunk<T>(items: T[], size: number): T[][] {

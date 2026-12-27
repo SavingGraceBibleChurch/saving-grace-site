@@ -18,5 +18,15 @@
   "path": "/our-history/",
   "field": "description",
   "reason": "Samuel asked on 2026-11-19 to stop mentioning the 2023 merger; the description now says the church was founded by three families in Preston in 2017."
+ },
+ {
+  "path": "/events/",
+  "field": "description",
+  "reason": "The church moved from Westmeadows to 100 Sydney Road, Coburg (first service 3 January 2027); on 2026-12-27 Samuel asked for the old address to be changed everywhere, so the suburb in this description is now Coburg."
+ },
+ {
+  "path": "/2024/01/making-a-difference-how-churches-in-australia-influence-melbournes-community/",
+  "field": "description",
+  "reason": "The church moved from Westmeadows to 100 Sydney Road, Coburg (first service 3 January 2027); on 2026-12-27 Samuel asked for the old address to be changed everywhere, so the suburb in this description is now Coburg."
  }
 ]

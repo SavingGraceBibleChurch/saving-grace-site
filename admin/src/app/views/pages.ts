@@ -147,7 +147,7 @@ export async function detailsPage(ctx: Ctx): Promise<Node> {
       h("h1", { class: "page-head__title", text: "Church details" })),
     h("p", { class: "page-head__lede", text: "Used in the footer of every page, on the contact page, the home page and in the information search engines read. Saving updates all of them." }),
     problems,
-    card("Address", h("div", { class: "form-grid" }, t("Street", "streetAddress", "e.g. Unit 5/217-219 Mickleham Rd"), t("Suburb", "addressLocality"), t("State", "addressRegion", "e.g. VIC"), t("Postcode", "postalCode")),
+    card("Address", h("div", { class: "form-grid" }, t("Street", "streetAddress", "e.g. 100 Sydney Road"), t("Suburb", "addressLocality"), t("State", "addressRegion", "e.g. VIC"), t("Postcode", "postalCode")),
       t("Map link", "map", "The Google Maps link for “Get directions”.")),
     card("Phone and email", h("div", { class: "form-grid" }, t("Phone", "phone", "Ten digits, e.g. 0450545589"), t("Email", "email"))),
     card("Service times",

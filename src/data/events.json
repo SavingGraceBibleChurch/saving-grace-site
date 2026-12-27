@@ -300,10 +300,10 @@
   "church": {
    "id": "church",
    "name": "Saving Grace Bible Church",
-   "address": "Unit 5/217-219 Mickleham Rd",
-   "locality": "Westmeadows, Victoria 3049",
+   "address": "100 Sydney Road",
+   "locality": "Coburg, Victoria 3058",
    "phone": "0450 545 589",
-   "mapHref": "https://goo.gl/maps/gL2hcbXG3Ci9zqRVA",
+   "mapHref": "https://www.google.com/maps/search/?api=1&query=100+Sydney+Road%2C+Coburg+VIC+3058",
    "legacyPath": "/venue/saving-grace-bible-church/"
   },
   "rye-civic-hall": {

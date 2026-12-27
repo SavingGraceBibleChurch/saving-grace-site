@@ -15,7 +15,7 @@
  "copy": {
   "aboutCopy": {
    "heading": "About us",
-   "paragraph": "At Saving Grace Bible Church, we aim to exalt the name of our Lord Jesus Christ and magnify the truths of Scripture in West Meadows, Victoria. We stand as a steadfast lighthouse of Christ-centered reformed dispensationalist theology, embracing the principles of Calvinism and the literal future of Bible prophecies with unwavering devotion.",
+   "paragraph": "At Saving Grace Bible Church, we aim to exalt the name of our Lord Jesus Christ and magnify the truths of Scripture in Coburg, Victoria. We stand as a steadfast lighthouse of Christ-centered reformed dispensationalist theology, embracing the principles of Calvinism and the literal future of Bible prophecies with unwavering devotion.",
    "learnMore": "Learn more about our church >",
    "learnMoreHref": "/about/",
    "giveHeading": "Give",
@@ -33,14 +33,14 @@
   "contactCopy": {
    "heading": "Contact Us",
    "name": "Saving Grace Bible Church",
-   "addressLine1": "Unit 5/217-219 Mickleham Rd,",
-   "addressLine2": "Westmeadows VIC 3049",
+   "addressLine1": "100 Sydney Road,",
+   "addressLine2": "Coburg VIC 3058",
    "telephone": "Tel: 0450545589",
    "telephoneHref": "tel:+61450545589",
    "email": "E-mail: info@savinggrace.org.au",
    "emailAddress": "info@savinggrace.org.au",
    "directions": "Get directions on the map →",
-   "directionsHref": "https://goo.gl/maps/gL2hcbXG3Ci9zqRVA"
+   "directionsHref": "https://www.google.com/maps/search/?api=1&query=100+Sydney+Road%2C+Coburg+VIC+3058"
   },
   "eventsCopy": {
    "heading": "Upcoming Events",
@@ -68,7 +68,7 @@
    "nameLine2": "Bible Church",
    "newHere": "New Here?",
    "serviceTime": "Sunday 10:30 AM",
-   "address": "Unit 5/217-219 Mickleham Rd, Westmeadows VIC 3049",
+   "address": "100 Sydney Road, Coburg VIC 3058",
    "join": "Join Us This Weekend",
    "joinHref": "/pages/lordsdayservice/"
   },

@@ -12,13 +12,13 @@
   "linkHref": "https://www.google.com/maps/search/?api=1&query=100+Sydney+Road%2C+Coburg+VIC+3058"
  },
  "contact": {
-  "streetAddress": "Unit 5/217-219 Mickleham Rd",
-  "addressLocality": "Westmeadows",
+  "streetAddress": "100 Sydney Road",
+  "addressLocality": "Coburg",
   "addressRegion": "VIC",
-  "postalCode": "3049",
+  "postalCode": "3058",
   "phone": "0450545589",
   "email": "info@savinggrace.org.au",
-  "map": "https://goo.gl/maps/gL2hcbXG3Ci9zqRVA"
+  "map": "https://www.google.com/maps/search/?api=1&query=100+Sydney+Road%2C+Coburg+VIC+3058"
  },
  "services": [
   "Morning Worship: 10:30 am – 12:30 pm",

@@ -17,7 +17,7 @@ export function GET() {
   const lines = [
     `# ${SITE_NAME}`,
     "",
-    `> ${SITE_NAME} is a Bible-based church in Westmeadows, Melbourne (Victoria, Australia), founded in 2017 and led by Pastor Wesam Saad. Sunday services: ${services.join("; ")}. The website publishes the church's sermons, each with a written description and most with a full transcript, and its Tuesday night Bible studies with study questions.`,
+    `> ${SITE_NAME} is a Bible-based church in ${contact.addressLocality}, Melbourne (Victoria, Australia), founded in 2017 and led by Pastor Wesam Saad. Sunday services: ${services.join("; ")}. The website publishes the church's sermons, each with a written description and most with a full transcript, and its Tuesday night Bible studies with study questions.`,
     "",
     `- Address: ${contact.streetAddress}, ${contact.addressLocality} ${contact.addressRegion} ${contact.postalCode}, Australia`,
     `- Phone: ${phone}`,
