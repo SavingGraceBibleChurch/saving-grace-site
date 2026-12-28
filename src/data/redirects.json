@@ -2245,13 +2245,13 @@
  },
  {
   "from": "/sermons/?sermon_topics=isaiah-556-7",
-  "to": "/sermons/passage/isaiah-556-7/",
+  "to": "/sermons/book/isaiah/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/isaiah-556-7",
-  "to": "/sermons/passage/isaiah-556-7/",
+  "to": "/sermons/book/isaiah/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -3085,37 +3085,37 @@
  },
  {
   "from": "/sermons/?sermon_topics=mark-1017-22",
-  "to": "/sermons/passage/mark-1017-22/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-1017-22",
-  "to": "/sermons/passage/mark-1017-22/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
  {
   "from": "/sermons/?sermon_topics=mark-1023-27",
-  "to": "/sermons/passage/mark-1023-27/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-1023-27",
-  "to": "/sermons/passage/mark-1023-27/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
  {
   "from": "/sermons/?sermon_topics=mark-1028-30",
-  "to": "/sermons/passage/mark-1028-30/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-1028-30",
-  "to": "/sermons/passage/mark-1028-30/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -3589,13 +3589,13 @@
  },
  {
   "from": "/sermons/?sermon_topics=mark-140-42",
-  "to": "/sermons/passage/mark-140-42/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-140-42",
-  "to": "/sermons/passage/mark-140-42/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -3901,13 +3901,13 @@
  },
  {
   "from": "/sermons/?sermon_topics=mark-213-17",
-  "to": "/sermons/passage/mark-213-17/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-213-17",
-  "to": "/sermons/passage/mark-213-17/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -3925,25 +3925,25 @@
  },
  {
   "from": "/sermons/?sermon_topics=mark-223-28",
-  "to": "/sermons/passage/mark-223-28/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-223-28",
-  "to": "/sermons/passage/mark-223-28/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
  {
   "from": "/sermons/?sermon_topics=mark-31-6",
-  "to": "/sermons/passage/mark-31-6/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-31-6",
-  "to": "/sermons/passage/mark-31-6/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -4429,25 +4429,25 @@
  },
  {
   "from": "/sermons/?sermon_topics=mark-834",
-  "to": "/sermons/passage/mark-834/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-834",
-  "to": "/sermons/passage/mark-834/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
  {
   "from": "/sermons/?sermon_topics=mark-835-38",
-  "to": "/sermons/passage/mark-835-38/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-835-38",
-  "to": "/sermons/passage/mark-835-38/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -4525,13 +4525,13 @@
  },
  {
   "from": "/sermons/?sermon_topics=mark-943-47",
-  "to": "/sermons/passage/mark-943-47/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/mark-943-47",
-  "to": "/sermons/passage/mark-943-47/",
+  "to": "/sermons/book/mark/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -4573,13 +4573,13 @@
  },
  {
   "from": "/sermons/?sermon_topics=matthew-1344",
-  "to": "/sermons/passage/matthew-1344/",
+  "to": "/sermons/book/matthew/",
   "match": "query",
   "note": "sermon filter"
  },
  {
   "from": "/sermons/?sermon_topics=/matthew-1344",
-  "to": "/sermons/passage/matthew-1344/",
+  "to": "/sermons/book/matthew/",
   "match": "query",
   "note": "sermon filter (leading slash form)"
  },
@@ -7333,9 +7333,9 @@
  },
  {
   "from": "/sermons/how-to-live-out-our-devotion/",
-  "to": "/sermons/how-to-live-out-our-devotion/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/the-king-and-his-kingdom-will-stand/",
@@ -7543,9 +7543,9 @@
  },
  {
   "from": "/sermons/the-costly-rewards/",
-  "to": "/sermons/the-costly-rewards/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/the-hand-of-the-almighty-and-the-arrows-of-the-wicked-one/",
@@ -7555,15 +7555,15 @@
  },
  {
   "from": "/sermons/impossible-to-believe/",
-  "to": "/sermons/impossible-to-believe/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/a-superficial-seeker-vs-a-genuine-seeker/",
-  "to": "/sermons/a-superficial-seeker-vs-a-genuine-seeker/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/how-to-enter-the-kingdom-of-god/",
@@ -7621,9 +7621,9 @@
  },
  {
   "from": "/sermons/a-call-to-the-pursuit-of-holiness/",
-  "to": "/sermons/a-call-to-the-pursuit-of-holiness/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/a-call-for-discernment/",
@@ -7693,9 +7693,9 @@
  },
  {
   "from": "/sermons/follow-jesus-no-thanks/",
-  "to": "/sermons/follow-jesus-no-thanks/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/new-heart-leads-to-a-sin-less-life-part-2/",
@@ -7705,9 +7705,9 @@
  },
  {
   "from": "/sermons/the-exclusivity-of-christ/",
-  "to": "/sermons/the-exclusivity-of-christ/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/the-centrality-of-the-cross-2/",
@@ -7771,9 +7771,9 @@
  },
  {
   "from": "/sermons/jesus-the-priceless-treasure-full-of-pleasure/",
-  "to": "/sermons/jesus-the-priceless-treasure-full-of-pleasure/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/exercising-your-spiritual-gifts-is-not-an-option/",
@@ -8077,9 +8077,9 @@
  },
  {
   "from": "/sermons/come-but-how/",
-  "to": "/sermons/come-but-how/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/whoever-thirsts-come/",
@@ -8233,15 +8233,15 @@
  },
  {
   "from": "/sermons/the-ugliness-of-legalism-part-2/",
-  "to": "/sermons/the-ugliness-of-legalism-part-2/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/the-ugliness-of-legalism/",
-  "to": "/sermons/the-ugliness-of-legalism/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/self-righteous-living/",
@@ -8251,9 +8251,9 @@
  },
  {
   "from": "/sermons/the-recieved-and-the-rejected/",
-  "to": "/sermons/the-recieved-and-the-rejected/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/the-dangers-of-self-righteousness/",
@@ -8275,9 +8275,9 @@
  },
  {
   "from": "/sermons/illustration-of-salvation/",
-  "to": "/sermons/illustration-of-salvation/",
+  "to": "/sermons/",
   "match": "prefix",
-  "note": "sermon pagination and query variants"
+  "note": "sermon pagination and query variants; sermon taken down 2026-12-29 at Samuel's request"
  },
  {
   "from": "/sermons/the-desire-of-priority-of-the-king/",
@@ -12259,13 +12259,13 @@
  },
  {
   "from": "/?p=29041",
-  "to": "/sermons/how-to-live-out-our-devotion/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29041",
-  "to": "/sermons/how-to-live-out-our-devotion/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -12679,13 +12679,13 @@
  },
  {
   "from": "/?p=29088",
-  "to": "/sermons/the-costly-rewards/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29088",
-  "to": "/sermons/the-costly-rewards/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -12703,25 +12703,25 @@
  },
  {
   "from": "/?p=29091",
-  "to": "/sermons/impossible-to-believe/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29091",
-  "to": "/sermons/impossible-to-believe/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?p=29137",
-  "to": "/sermons/a-superficial-seeker-vs-a-genuine-seeker/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29137",
-  "to": "/sermons/a-superficial-seeker-vs-a-genuine-seeker/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -12835,13 +12835,13 @@
  },
  {
   "from": "/?p=29148",
-  "to": "/sermons/a-call-to-the-pursuit-of-holiness/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29148",
-  "to": "/sermons/a-call-to-the-pursuit-of-holiness/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -12979,13 +12979,13 @@
  },
  {
   "from": "/?p=29181",
-  "to": "/sermons/follow-jesus-no-thanks/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29181",
-  "to": "/sermons/follow-jesus-no-thanks/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -13003,13 +13003,13 @@
  },
  {
   "from": "/?p=29185",
-  "to": "/sermons/the-exclusivity-of-christ/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29185",
-  "to": "/sermons/the-exclusivity-of-christ/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -13135,13 +13135,13 @@
  },
  {
   "from": "/?p=29202",
-  "to": "/sermons/jesus-the-priceless-treasure-full-of-pleasure/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29202",
-  "to": "/sermons/jesus-the-priceless-treasure-full-of-pleasure/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -13747,13 +13747,13 @@
  },
  {
   "from": "/?p=29420",
-  "to": "/sermons/come-but-how/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29420",
-  "to": "/sermons/come-but-how/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -14059,25 +14059,25 @@
  },
  {
   "from": "/?p=29474",
-  "to": "/sermons/the-ugliness-of-legalism-part-2/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29474",
-  "to": "/sermons/the-ugliness-of-legalism-part-2/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?p=29476",
-  "to": "/sermons/the-ugliness-of-legalism/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29476",
-  "to": "/sermons/the-ugliness-of-legalism/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -14095,13 +14095,13 @@
  },
  {
   "from": "/?p=29479",
-  "to": "/sermons/the-recieved-and-the-rejected/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29479",
-  "to": "/sermons/the-recieved-and-the-rejected/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -14143,13 +14143,13 @@
  },
  {
   "from": "/?p=29486",
-  "to": "/sermons/illustration-of-salvation/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
  {
   "from": "/?page_id=29486",
-  "to": "/sermons/illustration-of-salvation/",
+  "to": "/sermons/",
   "match": "query",
   "note": "WordPress shortlink"
  },
@@ -14344,5 +14344,101 @@
   "to": "/forms/",
   "match": "exact",
   "note": "WordPress Redirection plugin"
+ },
+ {
+  "from": "/sermons/passage/mark-1028-30/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-1023-27/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-1017-22/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-943-47/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-835-38/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-834/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/matthew-1344/",
+  "to": "/sermons/book/matthew/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/isaiah-556-7/",
+  "to": "/sermons/book/isaiah/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-31-6/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-223-28/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-213-17/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/sermons/passage/mark-140-42/",
+  "to": "/sermons/book/mark/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/studies/sessions/free-justification-and-commitment-to-christ/",
+  "to": "/studies/series/the-cost-of-salvation/",
+  "match": "exact",
+  "note": "taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/wp-content/uploads/2017/02/SavingGraceBC-Doctrinal-Statement.pdf",
+  "to": "/doctrinal-statement/",
+  "match": "exact",
+  "note": "doctrinal statement PDF taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/wp-content/uploads/2023/10/Saving-Grace-Bible-Church-Doctrinal-Statement.doc.pdf",
+  "to": "/doctrinal-statement/",
+  "match": "exact",
+  "note": "doctrinal statement PDF taken down 2026-12-29 at Samuel's request"
+ },
+ {
+  "from": "/wp-content/uploads/2024/01/Saving-Grace-Bible-Church-Doctrinal-Statement-V1_.pdf",
+  "to": "/doctrinal-statement/",
+  "match": "exact",
+  "note": "doctrinal statement PDF taken down 2026-12-29 at Samuel's request"
  }
 ]
